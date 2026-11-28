@@ -1,9 +1,9 @@
 # Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[codz]
-*$py.class
 .venv/
-
+__pycache__/
+*.py[cod]
+data/*.csv
+models/*.joblib
 # C extensions
 *.so
 
